@@ -34,6 +34,7 @@
 <br/>
 
 # Play map 1
+- `map1.html`
 - Stage 1: Fight zombies and find a tower!
 - You have to kill 10 zombies.
 <br/>
@@ -43,6 +44,7 @@
 <br/>
 
 # Play map 2
+- `map2.html`
 - Stage 2: Find a treasure box and a key to escape!
 - You have to find a treasure box and a key.
 <br/>
@@ -52,6 +54,7 @@
 <br/>
 
 # Play map 3
+- `map3.html`
 - Stage 3: Escape from the beach!
 - You need to get the necessary items.
 <br/>
@@ -61,6 +64,7 @@
 <br/>
 
 # Game end!
+- `end.html`
 - If you succeed to clear the game, the game ends showing the below page.
 - Congratulation😀
 <br/>
@@ -70,6 +74,7 @@
 <br/>
 
 # Game fail!
+- `fail_to_map.html`
 - If your HP is zero, the page below appears.
 - You can play again!
 <br/>
