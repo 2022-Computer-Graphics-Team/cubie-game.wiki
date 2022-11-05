@@ -1,1 +1,1 @@
-Welcome to the cubie-game wiki!
+![image](https://user-images.githubusercontent.com/77925666/200133515-73f35269-da8a-46c0-9f13-8d304c865981.png)
