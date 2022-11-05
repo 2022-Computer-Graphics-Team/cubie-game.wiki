@@ -1,4 +1,4 @@
-# TITLE
+# Title
 Introduce the title of our project, 'CUBIE GAME'!
 <br/>
 
@@ -6,7 +6,7 @@ Introduce the title of our project, 'CUBIE GAME'!
 
 <br/>
 
-# BRIEF DESCRIPTION
+# Brief Description
 Briefly introduce our project🙂
 <br/>
 
